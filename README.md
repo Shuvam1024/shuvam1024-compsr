@@ -148,6 +148,10 @@ Model A has the highest mean PSNR gain at every QP in this table. Model D has th
 
 A star marks the highest mean PSNR gain at that QP. Where three seeds exist, the cell is mean ± sample standard deviation (`ddof=1`). Plots:
 
+![PSNR gain against parameter count at the headline setting](results/psnr_gain_vs_params.png)
+
+![PSNR gain against AV1 QP](results/psnr_gain_vs_qp.png)
+
 - `results/psnr_gain_vs_params.png` — headline setting, PSNR gain against parameter count
 - `results/psnr_gain_vs_qp.png` — PSNR gain against AV1 QP
 
