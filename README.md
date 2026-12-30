@@ -1,5 +1,7 @@
 # compsr
 
+[![CI](https://github.com/Shuvam1024/shuvam1024-compsr/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Shuvam1024/shuvam1024-compsr/actions/workflows/ci.yml)
+
 Residual CNNs that restore the luma of an image after it has been downscaled, AV1-compressed, decoded, and Lanczos-upscaled back to the original resolution.
 
 The network does not replace the upscaler. It sits after it, at the display resolution, and predicts a residual added to the upscaled luma. Chroma stays on the codec's ordinary 4:2:0 path. That split matches a real decoder: the display process already upscales, and a small luma CNN is cheap enough to consider as a post-filter.
