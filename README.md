@@ -248,10 +248,12 @@ GitHub Actions (`.github/workflows/ci.yml`) runs those two commands on Python 3.
 | `compsr/train.py` | Seeded Adam/MSE loop |
 | `compsr/evaluate.py` | Full-test MSE, PSNR, SSIM |
 | `compsr/generate.py` | DIV2K → Lanczos → AV1 → patches |
+| `compsr/cli.py` | `python -m compsr` command-line interface |
 | `compsr/checksums.json` | sha256 for the 36 hosted archives |
 | `configs/train.yaml` | Shared budget and the settings that are actually trained |
 | `notebooks/` | Original Colab notebooks |
-| `results/` | Run JSON, `metrics.csv`, plots, efficiency, audit |
+| `results/` | Run JSON, checkpoints, `metrics.csv`, plots, efficiency, audit |
+| `tests/` | pytest suite: models, metrics, data, ONNX, and committed results |
 
 ## License
 
